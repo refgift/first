@@ -8,7 +8,9 @@
 - If you overcometh look-at-fear, your human intelligence can program first programs
 
 # Build
-- Get flex and make it: https://github.com/westes/flex
+- Get flex and make it: https://github.com/westes/flex, except Haiku which is good one.
+- If you make flex, run it with /usr/local/bin/flex
+- On bsd systems get gmake and use that instead of bsd make.
 - flex -8 first.l
 - cc lex.yy.c -o first -lfl
 - ./first < test.fst > test.c 
