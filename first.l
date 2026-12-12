@@ -86,7 +86,7 @@ out dx, al
                                                 }                                                                                                                          
                                         } 
 					if (type==0) {  			
-						printf("\n\tasm\(\"1: pause; rdrand %0; jae 1b;\":\"=r\"\(%s));",label);
+						printf("\n\tasm\(\"1: pause; rdrand %%0 ; jae 1b\":\"=r\"\(%s));",label);
 					} else {
 						fprintf(stderr,"Error at line %d RANDOM needs INTEGER LABEL for assign to.\n", linenum);
 					}
