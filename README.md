@@ -44,7 +44,9 @@
 # What Fails
 - Assignment of literal INTEGER to VARIABLE: instead of A:=0; try A := 0;
 - In general, spaces are required between and betwixt the elements of the language.
-
+- If % is removed from %0 after rdrand in generated C, it is the m4 utility, I think. 
+  The GNU m4 works, the BSD m4 fails. GNU m4 has --version, the other no.
+  
 # Limits
 - 256 character length DENOTATIONS. This is due to an arbitrary choice.
 - INTEGER is signed 128 bit values.
